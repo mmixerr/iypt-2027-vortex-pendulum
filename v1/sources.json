@@ -1,0 +1,476 @@
+[
+  {
+    "id": "T1",
+    "type": "tournament",
+    "author": "IYPT",
+    "year": "2027",
+    "title": "IYPT 2027 Problems · 13. Vortex pendulum",
+    "url": "https://iypt.org/iypt-2027-problems/",
+    "status": "Текст №13",
+    "note": "Вертикальная ось, частичное погружение, движение поперёк течения. Геометрия подвеса и размеры свободны."
+  },
+  {
+    "id": "T2",
+    "type": "tournament",
+    "author": "ТЮФ России",
+    "year": "17.07.2026",
+    "title": "13. Вихревой маятник",
+    "url": "https://iypt.ru/%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8/2026/13-%D0%B2%D0%B8%D1%85%D1%80%D0%B5%D0%B2%D0%BE%D0%B9-%D0%BC%D0%B0%D1%8F%D1%82%D0%BD%D0%B8%D0%BA/",
+    "status": "Индексированный текст",
+    "note": "Перевод и гипотезы с предупреждением об ИИ. Вертикальность явно не повторена, сохраняем её по T1. Серии измерений не подтверждены."
+  },
+  {
+    "id": "T3",
+    "type": "tournament",
+    "author": "CaYPT",
+    "year": "2027",
+    "title": "CaYPT 2027 References",
+    "url": "https://caypt.org/student-resources/caypt-2027-references/",
+    "status": "Оглавление",
+    "note": "Ссылка на страницу T4. Проценты в перечне не характеризуют достоверность опыта."
+  },
+  {
+    "id": "T4",
+    "type": "tournament",
+    "author": "CaYPT",
+    "year": "2027",
+    "title": "13. Vortex pendulum",
+    "url": "https://caypt.org/student-resources/caypt-2027-references/13-vortex-pendulm/",
+    "status": "Разделы I–III",
+    "note": "Два видео V2, V3, обсуждение D3 и работа P1. Ссылки проверены по назначениям. Собственного опыта нет."
+  },
+  {
+    "id": "T5",
+    "type": "tournament",
+    "author": "I. Martchenko, N. Karpenko-Chernikov, A. Zinkevich, A. Mirkin",
+    "year": "16.07.2026",
+    "title": "Preparation to the Young Physicists’ Tournaments’ 2027",
+    "url": "https://tmfcr.cz/40/pdf/kit.pdf#page=64",
+    "status": "PDF TMF ČR, раздел 13 и зеркало",
+    "note": "Библиография и видео, включая V1 и P9. Оригинальный каталог на kit.ilyam.org виден в индексе, копию не считаем отдельной работой.",
+    "alternate": "https://studylib.net/doc/28702133/fdd-2027-iypt-reference-kit"
+  },
+  {
+    "id": "T6",
+    "type": "tournament",
+    "author": "New Zealand Young Physicists’ Trust",
+    "year": "2027",
+    "title": "NZYPT 2027 problems",
+    "url": "https://iypt.org.nz/?page_id=458",
+    "status": "Национальный список",
+    "note": "В доступной подборке из семи задач этой темы нет. Не путать с полным международным списком."
+  },
+  {
+    "id": "T7",
+    "type": "tournament",
+    "author": "GYPT",
+    "year": "2027",
+    "title": "Aufgaben",
+    "url": "https://www.gypt.org/aufgaben.html",
+    "status": "Поисковый фрагмент",
+    "note": "Совпадает английское условие. Отдельная немецкая экспериментальная серия не обнаружена."
+  },
+  {
+    "id": "T8",
+    "type": "tournament",
+    "author": "Singapore Young Physicists’ Tournament",
+    "year": "2027",
+    "title": "Problems",
+    "url": "https://sypt.moe.edu.sg/sypt-2027/problems/",
+    "status": "Поисковый фрагмент",
+    "note": "Повторяется условие про вертикальный цилиндр. Данных для сравнения нет."
+  },
+  {
+    "id": "T9",
+    "type": "tournament",
+    "author": "TMF ČR",
+    "year": "2027",
+    "title": "Turnaj mladých fyziků · Zadání úloh",
+    "url": "https://tmfcr.cz/tasks.php?ver=en",
+    "status": "Английский фрагмент",
+    "note": "Подтверждает постановку. Страница меняется по сезонам, решения в фрагменте нет."
+  },
+  {
+    "id": "T10",
+    "type": "tournament",
+    "author": "Shanghai Normal University, площадка SHNU",
+    "year": "2027",
+    "title": "2027年第40届IYPT赛题与参考翻译及浅析 · 涡旋摆",
+    "url": "https://phylab.shnu.edu.cn/_upload/article/files/6e/0e/0ad479ae46c9a9f4a58a4b16c347/ed74bae5-8aa3-44fc-9932-b3a82ba57e55.pdf#page=9",
+    "status": "Фрагмент PDF на китайском",
+    "note": "Предложены приведённая скорость, учёт поверхности, инерции воды и блокировки. Авторство и собственные замеры не подтверждены."
+  },
+  {
+    "id": "P1",
+    "type": "study",
+    "author": "F. J. Huera-Huarte",
+    "year": "2026",
+    "title": "Vortex and wake-induced vibrations of a circular cylinder pendulum",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2026.104619",
+    "status": "Аннотация издателя",
+    "note": "A. Одиночный маятник даёт ветви отклика и захват. Сосед выше по течению меняет механизм. Глубина погружения и абсолютные амплитуды не установлены.",
+    "alternate": "https://www.sciencedirect.com/science/article/pii/S0889974626001192"
+  },
+  {
+    "id": "P2",
+    "type": "study",
+    "author": "F. Flemming, C. H. K. Williamson",
+    "year": "2005",
+    "title": "Vortex-induced vibrations of a pivoted cylinder",
+    "url": "https://doi.org/10.1017/S0022112004001831",
+    "status": "Текст PDF, §2–3, рис. 6",
+    "note": "A. Сравнение инерций и движения конца, визуализация вдоль оси. Упругий шарнир и длинное тело ограничивают перенос."
+  },
+  {
+    "id": "P3",
+    "type": "study",
+    "author": "E. Konstantinidis, J. Zhao, J. Leontini, D. Lo Jacono, J. Sheridan",
+    "year": "2020",
+    "title": "Phase dynamics of effective drag and lift components in vortex-induced vibration at low mass–damping",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2020.103028",
+    "status": "PDF arXiv, рис. 4, табл. 1",
+    "note": "A. Синхронно измерены перемещение и сила. Частота силы не всегда совпадает с частотой движения. Малый зазор, без вращения.",
+    "alternate": "https://arxiv.org/pdf/1906.07375"
+  },
+  {
+    "id": "P4",
+    "type": "study",
+    "author": "P. Mohtat, A. Ekmekci",
+    "year": "2024",
+    "title": "The effect of end conditions on the body motion and near-wake flow structure of a circular cylinder under vortex-induced vibration",
+    "url": "https://doi.org/10.1017/jfm.2024.747",
+    "status": "HTML, §2 и 3.1, рис. 3–4",
+    "note": "A. Проверка роли торца при постоянной массе. Меняется в основном нижняя ветвь. Порог зазора специфичен для геометрии."
+  },
+  {
+    "id": "P5",
+    "type": "study",
+    "author": "M. A. Benitz и соавт.",
+    "year": "2016",
+    "title": "CFD simulations and experimental measurements of flow past free-surface piercing, finite length cylinders with varying aspect ratios",
+    "url": "https://doi.org/10.1016/j.compfluid.2016.06.013",
+    "status": "Аннотация RWU",
+    "note": "A. Профиль St по глубине и подавление дорожки при малом удлинении. Неподвижный цилиндр не даёт кривой отклика.",
+    "alternate": "https://docs.rwu.edu/seccm_fp/13/"
+  },
+  {
+    "id": "P6",
+    "type": "study",
+    "author": "R. T. Gonçalves и соавт.",
+    "year": "2013",
+    "title": "Two-degree-of-freedom vortex-induced vibration of circular cylinders with very low aspect ratio and small mass ratio",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2013.02.004",
+    "status": "Фрагменты статьи",
+    "note": "A. Отношения масс 1,00 / 2,62 / 4,36, глубины 0,3–2 D. Концевое перемещение. Считать связанной с D1."
+  },
+  {
+    "id": "P7",
+    "type": "study",
+    "author": "R. T. Gonçalves, J. R. Meneghini, A. L. C. Fujarra",
+    "year": "2018",
+    "title": "Vortex-induced vibration of floating circular cylinders with very low aspect ratio",
+    "url": "https://doi.org/10.1016/j.oceaneng.2018.02.019",
+    "status": "Фрагменты статьи",
+    "note": "B. Шесть степеней свободы, спектры и амплитуды. Совпадение всех серий с D1 не установлено. Нет подвеса сверху."
+  },
+  {
+    "id": "P8",
+    "type": "study",
+    "author": "T. L. Morse, R. Govardhan, C. H. K. Williamson",
+    "year": "2008",
+    "title": "The effect of end conditions on the vortex-induced vibration of cylinders",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0889974608000728",
+    "status": "Фрагмент и обсуждение P4",
+    "note": "A. Пластина на теле, неподвижная пластина или свободный торец. Критерий для заданного движения нельзя автоматически применять к свободному."
+  },
+  {
+    "id": "P9",
+    "type": "study",
+    "author": "J. Kim, M. Song, D. Kim",
+    "year": "2018",
+    "title": "Large-amplitude flow-induced vibration of cylindrical pendulums",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2018.01.011",
+    "status": "Фрагменты аннотации и введения",
+    "note": "B. Сопоставляются гидродинамический и изгибающий моменты. Жёсткость листа не эквивалентна весу груза."
+  },
+  {
+    "id": "P10",
+    "type": "study",
+    "author": "U. Fey, M. König, H. Eckelmann",
+    "year": "1998",
+    "title": "A new Strouhal–Reynolds-number relationship for the circular cylinder in the range 47 < Re < 2 × 10⁵",
+    "url": "https://doi.org/10.1063/1.869675",
+    "status": "Аннотация AIP",
+    "note": "B. Экспериментальная зависимость для разных режимов. Начало дорожки около 47 в эталонной задаче. Не граница VIV маятника."
+  },
+  {
+    "id": "P11",
+    "type": "study",
+    "author": "C. H. K. Williamson, R. Govardhan",
+    "year": "2004",
+    "title": "Vortex-induced vibrations",
+    "url": "https://doi.org/10.1146/annurev.fluid.36.050802.122128",
+    "status": "Обзор, фрагменты PDF",
+    "note": "B. История ветвей, гистерезиса и роли массы. Опыты в воздухе при большой относительной массе не равнозначны водным."
+  },
+  {
+    "id": "P12",
+    "type": "study",
+    "author": "R. N. Govardhan, C. H. K. Williamson",
+    "year": "2006",
+    "title": "Defining the ‘modified Griffin plot’ in vortex-induced vibration: revealing the effect of Reynolds number using controlled damping",
+    "url": "https://doi.org/10.1017/S0022112006000310",
+    "status": "Аннотация Cambridge",
+    "note": "B. Вклад Re в высоту пика при управляемом затухании. Эмпирическую кривую для короткого груза требуется перепроверить."
+  },
+  {
+    "id": "P13",
+    "type": "study",
+    "author": "R. Govardhan, C. H. K. Williamson",
+    "year": "2002",
+    "title": "Resonance forever: existence of a critical mass and an infinite regime of resonance in vortex-induced vibration",
+    "url": "https://doi.org/10.1017/S0022112002002318",
+    "status": "Фрагмент PDF и аннотации",
+    "note": "B. В специальной системе найдена критическая масса около 0,54 в относительных единицах. Это не критерий для висящего груза."
+  },
+  {
+    "id": "P14",
+    "type": "study",
+    "author": "A. Duranay, A. E. Demirhan, E. Dobruçali, O. K. Kinaci",
+    "year": "2025",
+    "title": "Circular cylinders exposed to vortex-induced vibrations in restricted waters: VIV response from the bottom to the free surface",
+    "url": "https://doi.org/10.1016/j.apor.2025.104430",
+    "status": "Фрагменты статьи",
+    "note": "C. Тело поднимают от дна до пересечения зеркала, поперечная свобода, Re от 12 до 90 тысяч. Иная ориентация относительно поверхности."
+  },
+  {
+    "id": "P15",
+    "type": "study",
+    "author": "M. Gu, B. Song, B. Zhang, Z. Mao, W. Tian",
+    "year": "2020",
+    "title": "The effects of submergence depth on Vortex-Induced Vibration (VIV) and energy harvesting of a circular cylinder",
+    "url": "https://doi.org/10.1016/j.renene.2019.11.086",
+    "status": "Аннотация, фрагмент",
+    "note": "C. Насыщение отклика при глубине 0,5 м относится к их преобразователю. Погружённая длина вертикального груза имеет иной смысл."
+  },
+  {
+    "id": "P16",
+    "type": "study",
+    "author": "Л. Х. Блюмина, К. К. Федяевский",
+    "year": "1969",
+    "title": "Исследование влияния вынужденных колебаний цилиндра в воздушном потоке на механизм срыва вихрей",
+    "url": "https://mzg.ipmnet.ru/files/1969/1969-1/mzg1969_n1_p118-119.pdf",
+    "status": "Текст, с. 118–119",
+    "note": "B. Разделены частота заданного движения и частота срыва за покоящимся телом. Амплитуда задана приводом, среда воздушная."
+  },
+  {
+    "id": "P17",
+    "type": "study",
+    "author": "F. J. Huera-Huarte",
+    "year": "2026",
+    "title": "Energy harvesting from vortex-induced vibrations using a pendulum",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2025.104449",
+    "status": "Аннотация издателя",
+    "note": "A. Канал, варьируют скорость и тормозной момент. Максимум мощности в узкой зоне захвата. Постоянный момент отличается от вязкого трения."
+  },
+  {
+    "id": "P18",
+    "type": "study",
+    "author": "F. J. Huera-Huarte",
+    "year": "2026",
+    "title": "Energy harvesting from vortex-induced vibrations using a pendulum with near-wake interference",
+    "url": "https://doi.org/10.1016/j.jfluidstructs.2026.104674",
+    "status": "Аннотация издателя",
+    "note": "B. Электромагнитный тормоз, скорости примерно 4–12 в приведённых единицах, расстояния 2–4 D. Пример помехи от соседнего цилиндра."
+  },
+  {
+    "id": "P19",
+    "type": "study",
+    "author": "Varghese Mathai, Laura Loeffen, Timothy Chan, Sander Wildeman",
+    "year": "2019",
+    "title": "Dynamics of heavy and buoyant underwater pendulums",
+    "url": "https://doi.org/10.1017/jfm.2018.867",
+    "status": "Фрагменты статьи",
+    "note": "A. Свободный спад с учётом плавучести, присоединённой массы, нелинейного сопротивления и трения. Нет набегающего потока."
+  },
+  {
+    "id": "P20",
+    "type": "study",
+    "author": "G. K. Jankee, S. Yadala, E. Æsøy, J. R. Dawson, N. A. Worth",
+    "year": "2025",
+    "title": "Scaling and dynamics of vortex lock-in for circular cylinders in an oscillating flow",
+    "url": "https://doi.org/10.1017/jfm.2024.1122",
+    "status": "Текст издателя, фрагмент",
+    "note": "B. Спектральная проверка внешней модуляции потока. Возможна синхронизация с половинной частотой воздействия. Механический подвес не требуется."
+  },
+  {
+    "id": "D1",
+    "type": "resource",
+    "author": "Rodolfo Trentin Gonçalves, USP",
+    "year": "2013",
+    "title": "Vibrações induzidas pela emissão de vórtices em cilindros com baixa razão de aspecto",
+    "url": "https://teses.usp.br/teses/disponiveis/3/3135/tde-08072014-104328/publico/Tese_GoncalvesRT_final.pdf",
+    "status": "Диссертация, главы 4–5",
+    "note": "A. Числа из табл. 14, 15, 18 и текста к рис. 76 и 116. Португальский оригинал. Не опубликованный ряд положения во времени."
+  },
+  {
+    "id": "D2",
+    "type": "resource",
+    "author": "Harvard Natural Sciences Lecture Demonstrations",
+    "year": "б. г.",
+    "title": "Vortex Shedding in Water",
+    "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/vortex-shedding",
+    "status": "Полное описание установки",
+    "note": "A. Точная механическая аналогия. Подвес на острой кромке и настройка гайками. Значение погружения и ошибка размаха не даны."
+  },
+  {
+    "id": "D3",
+    "type": "resource",
+    "author": "Patrick, tpg2114 и др., Physics Stack Exchange",
+    "year": "2013",
+    "title": "How do you calculate vortex shedding frequency?",
+    "url": "https://physics.stackexchange.com/questions/70291/how-do-you-calculate-vortex-shedding-frequency",
+    "status": "Вопрос и обсуждение",
+    "note": "C. Полезно отличать определение St от независимой калибровки. Форум не служит источником коэффициентов."
+  },
+  {
+    "id": "D4",
+    "type": "resource",
+    "author": "Pengqian Deng, Zenodo",
+    "year": "28.01.2026",
+    "title": "Experimental Dataset and Processing Program for Rigid Cylinder Fluid–Structure Interaction Experiments",
+    "url": "https://doi.org/10.5281/zenodo.18398883",
+    "status": "Карточка v1, список файлов",
+    "note": "C. Есть initial_data_csv.zip и MATLAB. Содержимое, лицензия повторного использования и геометрия не проверены. Измерения из архива не использованы."
+  },
+  {
+    "id": "D5",
+    "type": "resource",
+    "author": "G. K. Jankee и соавт., DataverseNO",
+    "year": "2025",
+    "title": "Replication data for: Scaling and dynamics of vortex lock-in for circular cylinders in an oscillating flow",
+    "url": "https://doi.org/10.18710/BSTYXU",
+    "status": "Описание набора",
+    "note": "B. Данные для P20, полезны при проверке пульсаций насоса. Файлы не анализировались, перемещение маятника не подтверждено."
+  },
+  {
+    "id": "V1",
+    "type": "video",
+    "author": "Harvard Natural Sciences Lecture Demonstrations",
+    "year": "22.06.2012",
+    "title": "Vortex Shedding in Water",
+    "url": "https://www.youtube.com/watch?v=_Hbbkd2d3H8",
+    "status": "Описание YouTube, D2, дата T5",
+    "note": "Самое близкое демо. По описанию частично погружённый цилиндр качается поперёк потока при настройке частоты. Числа взяты из D2."
+  },
+  {
+    "id": "V2",
+    "type": "video",
+    "author": "Hubert Chanson",
+    "year": "13.10.2022",
+    "title": "Vortex shedding – Flow visualisation",
+    "url": "https://www.youtube.com/watch?v=QvGwtBc0yzs",
+    "status": "Описание YouTube",
+    "note": "Перечислены мелководный след, поперечные автоколебания маятника и квадратный цилиндр в трубе. Параметры маятника не извлечены."
+  },
+  {
+    "id": "V3",
+    "type": "video",
+    "author": "Fluid-Structure Interactions",
+    "year": "б. г.",
+    "title": "Inline Vortex-Induced Vibrations",
+    "url": "https://www.youtube.com/watch?v=MyIRjIvQtXY",
+    "status": "T4 и заголовок YouTube",
+    "note": "Продольные колебания. Для обсуждения второй координаты. Нет подтверждённых размеров, даты или частот."
+  },
+  {
+    "id": "V4",
+    "type": "video",
+    "author": "Bai’s IYPT Physics Lab",
+    "year": "07.08.2026",
+    "title": "IYPT 2027 13. Vortex pendulum (Competition Materials)",
+    "url": "https://www.youtube.com/watch?v=ZpbP2t7GSCk",
+    "status": "Описание YouTube",
+    "note": "Анонс с предложением запросить презентацию, отчёт и COMSOL. Содержание пакета и результаты не проверены. Не засчитан как решение."
+  },
+  {
+    "id": "V5",
+    "type": "video",
+    "author": "Gabe Weymouth",
+    "year": "15.11.2018",
+    "title": "Vortex Induced Vibrations demo",
+    "url": "https://www.youtube.com/watch?v=UHFJPmtKqGo",
+    "status": "Описание и каталог канала, дата T5",
+    "note": "Учебное демо Southampton, 1 мин 31 с по каталогу. Ориентация и погружение не установлены."
+  },
+  {
+    "id": "V6",
+    "type": "video",
+    "author": "Narakorn Srinil",
+    "year": "30.06.2012",
+    "title": "VIV of Rigid Cylinder",
+    "url": "https://www.youtube.com/watch?v=nr74oLQI-p0",
+    "status": "Только запись T5",
+    "note": "Жёсткое тело. Вид подвеса и глубина неизвестны. Для сравнения с гибким цилиндром."
+  },
+  {
+    "id": "V7",
+    "type": "video",
+    "author": "Antonio Martín-Alcántara",
+    "year": "29.11.2020",
+    "title": "Vortex-induced vibrations on a 2D cylinder @ Re = 3000 with OpenFOAM",
+    "url": "https://www.youtube.com/watch?v=snuN3TQNwFc",
+    "status": "Только запись T5",
+    "note": "Плоский расчёт. Не воспроизводит нижний торец и зеркало воды."
+  },
+  {
+    "id": "V8",
+    "type": "video",
+    "author": "Engineer Leo",
+    "year": "06.06.2016",
+    "title": "CBCFD 2016 - Vortex induced vibration (VIV) - cylinder",
+    "url": "https://www.youtube.com/watch?v=w091_IMNhTk",
+    "status": "Только запись T5",
+    "note": "Иллюстрация VIV. Граничные условия и проверка расчёта не известны."
+  },
+  {
+    "id": "V9",
+    "type": "video",
+    "author": "Narakorn Srinil",
+    "year": "17.10.2024",
+    "title": "VIV in waves",
+    "url": "https://www.youtube.com/shorts/ijsY3Dbu9Tc",
+    "status": "Только запись T5",
+    "note": "Волновое воздействие как альтернативный источник периодичности. Нет подтверждённых значений скорости."
+  },
+  {
+    "id": "V10",
+    "type": "video",
+    "author": "Sumesh Ghatane",
+    "year": "06.10.2023",
+    "title": "Vortex Induced Vibration Based Hydro Turbine",
+    "url": "https://www.youtube.com/shorts/PAKInUlWeGY",
+    "status": "Только запись T5",
+    "note": "Применение для отбора энергии. Неизвестны нагрузка и мощность."
+  },
+  {
+    "id": "V11",
+    "type": "video",
+    "author": "Xingwen Zheng",
+    "year": "28.10.2022",
+    "title": "The wake-induced vibration and vortex-induced vibration of the seal whisker in experiments",
+    "url": "https://www.youtube.com/watch?v=2k-4cZdlRNQ",
+    "status": "Только запись T5",
+    "note": "Полезно различие собственного и стороннего следа. Форма тела иная."
+  },
+  {
+    "id": "V12",
+    "type": "video",
+    "author": "Fluid-Structure Interactions",
+    "year": "11.02.2022",
+    "title": "Vortex-induced vibrations of a cylinder in inelastic shear-thinning and shear-thickening fluids",
+    "url": "https://www.youtube.com/watch?v=a_i1oe7h8Kk",
+    "status": "Только запись T5",
+    "note": "Реология иная. Нельзя использовать как численную калибровку для воды."
+  }
+]
